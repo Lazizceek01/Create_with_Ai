@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Landing Page",
+  "description": "A highly polished, modern landing page for Verdant - an AI-powered intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
